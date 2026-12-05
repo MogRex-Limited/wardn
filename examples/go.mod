@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/MogRex-Limited/wardn v0.0.0
 	github.com/go-chi/chi/v5 v5.5.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
